@@ -1,0 +1,220 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soporte al ciudadano | Municipalidad Distrital de Zana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-container">
+        <div class="header-logo">
+            <img src="https://pbs.twimg.com/profile_images/378800000735297352/e4ad4c5fbd31b21756ae258d1249ea98_400x400.png" alt="Logo Municipalidad">
+            <div class="header-text">
+                <div class="header-title">Municipalidad Distrital de Zana</div>
+                <div class="header-subtitle">Portal de Servicios</div>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-house"></i> Inicio
+            </a>
+            <a href="tramites.html" class="nav-item">
+                <i class="fa-solid fa-file-signature"></i> Tramites
+            </a>
+            <a href="pagos.html" class="nav-item">
+                <i class="fa-solid fa-credit-card"></i> Pagos
+            </a>
+            <a href="denuncias.html" class="nav-item">
+                <i class="fa-solid fa-bullhorn"></i> Denuncias
+            </a>
+            <a href="mesa_partes.html" class="nav-item">
+                <i class="fa-solid fa-envelope-open"></i> Mesa de Partes
+            </a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="btn-icon" title="Buscar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <button class="btn-icon" title="Idioma">
+                <i class="fa-solid fa-globe"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="section support-hero">
+        <div class="container">
+            <div class="support-head">
+                <div class="support-pill"><i class="fa-solid fa-headset"></i> Soporte ciudadano</div>
+                <h1 class="section-title">Solicita soporte en linea</h1>
+                <p class="section-subtitle">Completa el formulario o usa uno de nuestros canales directos. Un agente municipal revisara tu caso y te respondera por correo.</p>
+                <div class="support-tags">
+                    <span class="chip">Tiempo de respuesta: 24h</span>
+                    <span class="chip">Prioridad para incidencias</span>
+                    <span class="chip">Atencion L-V 8:00-17:00</span>
+                </div>
+            </div>
+
+            <div class="support-grid">
+                <div class="support-card">
+                    <div class="support-card-header">
+                        <div class="support-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                        <div>
+                            <h3>Canales de ayuda</h3>
+                            <p>Escoge el canal que prefieras antes de abrir un ticket.</p>
+                        </div>
+                    </div>
+                    <ul class="support-list">
+                        <li>
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                            <div>
+                                <strong>Correo directo</strong>
+                                <span>soporte@Zana.gob.pe</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone-volume"></i>
+                            <div>
+                                <strong>Telefono</strong>
+                                <span>+51 (0) 123 456 7890</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                            <div>
+                                <strong>Casos urgentes</strong>
+                                <span>Escribe URGENTE en el asunto para priorizar.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <div>
+                                <strong>Seguridad</strong>
+                                <span>No compartas contrasenas ni datos sensibles.</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="support-note">
+                        <i class="fa-solid fa-circle-info"></i>
+                        Te responderemos por correo con el numero de ticket.
+                    </div>
+                </div>
+
+                <div class="section-box support-form-box">
+                    <form class="form support-form">
+                        <div class="form-grid">
+                            <div>
+                                <label>Nombre</label>
+                                <input type="text" required placeholder="Tu nombre">
+                            </div>
+                            <div>
+                                <label>Correo electronico</label>
+                                <input type="email" required placeholder="correo@ejemplo.com">
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div>
+                                <label>Tipo de consulta</label>
+                                <select required>
+                                    <option value="">Selecciona una opcion</option>
+                                    <option>Tramites y licencias</option>
+                                    <option>Pagos y recibos</option>
+                                    <option>Reporte de incidencias</option>
+                                    <option>Soporte tecnico</option>
+                                    <option>Otros</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>Asunto</label>
+                                <input type="text" required placeholder="Motivo de la consulta">
+                            </div>
+                        </div>
+
+                        <label>Mensaje</label>
+                        <textarea rows="4" required placeholder="Describe tu consulta o problema"></textarea>
+
+                        <div class="support-form-footer">
+                            <div class="support-privacy"><i class="fa-solid fa-lock"></i> Tus datos se usan solo para contactarte.</div>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fa-solid fa-headset"></i>
+                                Enviar solicitud de soporte
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>Sobre Nosotros</h4>
+            <ul>
+                <li><a href="index.html">Municipalidad</a></li>
+                <li><a href="transparencia.html">Autoridades</a></li>
+                <li><a href="transparencia.html">Mision y Vision</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Servicios</h4>
+            <ul>
+                <li><a href="tramites.html">Tramites</a></li>
+                <li><a href="pagos.html">Pagos</a></li>
+                <li><a href="denuncias.html">Denuncias</a></li>
+                <li><a href="mesa_partes.html">Mesa de Partes</a></li>
+                <li><a href="soporte.html" target="_blank" rel="noopener">Soporte</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Transparencia</h4>
+            <ul>
+                <li><a href="transparencia.html">Informacion Publica</a></li>
+                <li><a href="transparencia.html#presupuesto">Presupuesto</a></li>
+                <li><a href="transparencia.html#contratos">Contratos</a></li>
+                <li><a href="transparencia.html#auditoria">Reportes y Auditoria</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contacto</h4>
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+511234567890">+51 (0) 123 456 7890</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:soporte@Zana.gob.pe">soporte@Zana.gob.pe</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-map-pin"></i>
+                <a href="https://maps.google.com/?q=Zana,Lambayeque,Peru" target="_blank" rel="noopener">Zana, Lambayeque, Peru</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Municipalidad Distrital de Zana. Todos los derechos reservados.</p>
+        <div class="footer-links">
+            <a href="transparencia.html#privacidad">Privacidad</a>
+            <a href="transparencia.html#terminos">Terminos de uso</a>
+            <a href="transparencia.html#accesibilidad">Accesibilidad</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

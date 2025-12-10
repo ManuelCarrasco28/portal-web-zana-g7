@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar backup | Municipalidad Distrital de Za&ntilde;a</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-container">
+        <div class="header-logo">
+            <img src="https://pbs.twimg.com/profile_images/378800000735297352/e4ad4c5fbd31b21756ae258d1249ea98_400x400.png" alt="Logo Municipalidad">
+            <div class="header-text">
+                <div class="header-title">Municipalidad Distrital de Za&ntilde;a</div>
+                <div class="header-subtitle">Portal de Servicios</div>
+            </div>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-item">
+                <i class="fa-solid fa-house"></i> Inicio
+            </a>
+            <a href="tramites.html" class="nav-item">
+                <i class="fa-solid fa-file-signature"></i> Tr&aacute;mites
+            </a>
+            <a href="pagos.html" class="nav-item">
+                <i class="fa-solid fa-credit-card"></i> Pagos
+            </a>
+            <a href="denuncias.html" class="nav-item">
+                <i class="fa-solid fa-bullhorn"></i> Denuncias
+            </a>
+            <a href="mesa_partes.html" class="nav-item">
+                <i class="fa-solid fa-envelope-open"></i> Mesa de Partes
+            </a>
+        </nav>
+
+        <div class="header-actions">
+            <button class="btn-icon" title="Buscar">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <button class="btn-icon" title="Idioma">
+                <i class="fa-solid fa-globe"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title">Registrar nuevo backup</h1>
+            <p class="section-subtitle">Formulario de alta de backups (simulado).</p>
+
+            <div class="section-box">
+                <form class="form" id="backupForm">
+                    <label>Nombre del backup</label>
+                    <input id="nombreBackup" required>
+
+                    <label>Tipo</label>
+                    <select id="tipoBackup">
+                        <option value="Full">Full</option>
+                        <option value="Incremental">Incremental</option>
+                        <option value="Diferencial">Diferencial</option>
+                    </select>
+
+                    <label>Fecha</label>
+                    <input type="date" id="fechaBackup" required>
+
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                        Guardar backup
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>Sobre Nosotros</h4>
+            <ul>
+                <li><a href="index.html">Municipalidad</a></li>
+                <li><a href="transparencia.html">Autoridades</a></li>
+                <li><a href="transparencia.html">Mision y Vision</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Servicios</h4>
+            <ul>
+                <li><a href="tramites.html">Tramites</a></li>
+                <li><a href="pagos.html">Pagos</a></li>
+                <li><a href="denuncias.html">Denuncias</a></li>
+                <li><a href="mesa_partes.html">Mesa de Partes</a></li>
+                <li><a href="soporte.html" target="_blank" rel="noopener">Soporte</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Transparencia</h4>
+            <ul>
+                <li><a href="transparencia.html">Informacion Publica</a></li>
+                <li><a href="transparencia.html#presupuesto">Presupuesto</a></li>
+                <li><a href="transparencia.html#contratos">Contratos</a></li>
+                <li><a href="transparencia.html#auditoria">Reportes y Auditoria</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contacto</h4>
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                <a href="tel:+511234567890">+51 (0) 123 456 7890</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="mailto:soporte@Zana.gob.pe">soporte@Zana.gob.pe</a>
+            </p>
+            <p>
+                <i class="fa-solid fa-map-pin"></i>
+                <a href="https://maps.google.com/?q=Zana,Lambayeque,Peru" target="_blank" rel="noopener">Zana, Lambayeque, Peru</a>
+            </p>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Municipalidad Distrital de Zana. Todos los derechos reservados.</p>
+        <div class="footer-links">
+            <a href="transparencia.html#privacidad">Privacidad</a>
+            <a href="transparencia.html#terminos">Terminos de uso</a>
+            <a href="transparencia.html#accesibilidad">Accesibilidad</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+const STORAGE_KEY = "backups_portal_Zana";
+const form = document.getElementById("backupForm");
+
+function cargar(){
+    return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+}
+function guardar(lista){
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(lista));
+}
+
+form.addEventListener("submit", e=>{
+    e.preventDefault();
+    const lista = cargar();
+    lista.push({
+        nombre: document.getElementById("nombreBackup").value,
+        tipo: document.getElementById("tipoBackup").value,
+        fecha: document.getElementById("fechaBackup").value
+    });
+    guardar(lista);
+    alert("Backup registrado (demo).");
+    window.location.href = "backups.html";
+});
+</script>
+</body>
+</html>
+
